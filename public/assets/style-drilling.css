@@ -1,0 +1,224 @@
+h2{
+    color: #0C5E8D;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 65px;
+    margin-top: 62px;
+}
+.equipment .container{
+    max-width: 1600px !important;
+    font-family: "Roboto-Regular-Regular", sans-serif;
+}
+.equipment__button{
+    border-radius: 1200px;
+    border: none;
+    font-size: 11px;
+    min-height: 30px;
+    min-width: 75px;
+}
+.equipment__button_primary{
+    background-color: #548EB4;
+    color: #fff;
+}
+.equipment__button_secondary{
+    background-color: inherit;
+    color: #548EB4;
+}
+.equipment__button_danger{
+    background-color: #EE3F3F;
+    min-width: 117px;
+    margin-left: 15px;
+}
+.equipment__button_outline_primary{
+    border: 1px solid #0C5E8D;
+    border-radius: 5px;
+    width: 52px;
+    height: 26px;
+    color: #0C5E8D;
+    font-size: 10px;
+}
+aside{
+    max-width: 100% !important;
+    display: block;
+    visibility: visible;
+    background-color: #fff;
+    z-index: 10000;
+    font-family: "Roboto-Regular", sans-serif;
+    box-shadow: 20px 0 20px rgba(0,0,0,.2);
+    margin: 0;
+    padding-top: 290px;
+    padding-bottom: 80%;
+}
+.aside__showbutton{
+    margin-top: 20px;
+    display: none;
+}
+.aside__showbutton::after{
+    content: "";
+}
+.aside__showbutton_close{
+    display: none;
+}
+.aside__showbutton_close::after{
+    position: absolute;
+    content: url(../images/cross.svg);
+}
+.aside__options{
+    margin: auto;
+    max-width: 205px;
+}
+.aside__field{
+    width: 205px;
+    height: 35px;
+    background-color: #fff;
+    border: 1px solid #0C5E8D;
+    border-radius: 120px;
+    color: #0C5E8D;
+    text-align: left;
+    margin-bottom: 20px;
+}
+.field_search{
+    padding-left: 35px;
+    background: url(../images/search.svg) no-repeat 5% 50%;
+    background-size: 15px 15px; 
+}
+.field_search::placeholder{
+    color: #0C5E8D;
+}
+.aside__text{
+    color: #0C5E8D;
+    margin-left: 10px;
+    margin-top: 0;
+}
+.aside__field:after{
+    position: absolute;
+    right: 20px;
+    content: url(../images/arrow.svg);
+}
+.aside__dropdown_menu{
+    width: 100%;
+}
+.main__view{
+    color: #0C5E8D;
+    font-weight: lighter;
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+.view__img{
+    height: 11px;
+    width: 11px;
+    margin-top: 4px;
+}
+.main__section{
+    display: grid;
+    grid-template-columns: 3fr 7fr 1fr;
+    border: 1px solid #A0A0A055;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+}
+.equip__img{
+    margin: auto;
+}
+.equip__description{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 39px 0 20px;
+    color: #0C5E8D;
+}
+.equip__description h3{
+    font-weight: bold;
+    font-size: 20px;
+    color: #013655;
+}
+.equip__actions{
+    color: #0C5E8D;
+    display: flex;
+    flex-direction: column-reverse;
+}
+.actions__row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.actions__star{
+    cursor: pointer;
+}
+.paginator{
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+.paginator__entry{
+    color: #0C5E8D;
+    font-size: 13px;
+    line-height: 18px; 
+    text-align: center;
+    padding: 7px 12px;
+    border: 1px solid #0C5E8D;
+    border-radius: 100%;
+    margin-left: 20px;
+}
+.paginator__entry_dots{
+    font-weight: bold;
+    font-size: 30px;
+    border: none;
+}
+
+@media screen and (max-width: 1000px){
+    aside{
+        display: none;
+        position: absolute !important;
+        height: 300px;
+        top: 260px;
+        left: 0;
+        right: 0;
+        padding: 0px;
+        width: 100%;
+    }
+    .aside__showbutton{
+        display: block;
+    }
+    .main__view{
+        font-size: 18px;
+    }
+    .main__section{
+        grid-template-rows: 6fr 1fr;
+        grid-template-columns: 4fr 4fr 2fr;
+        padding: 18px 7px;
+    }
+    .equip__description h3{
+        font-size: 20px;
+    }
+    .equip__description{
+        font-size: 10px;
+    }
+    .equip__img{
+        width: 150px;
+        height: 125px;
+    }
+    .equip__actions{
+        grid-row: 2;
+        grid-column: 3;
+    }
+    .equip__description{
+        grid-column: 2/4;
+    }
+}
+@media screen and (max-width: 820px){
+    aside{
+        top: 200px;
+    }
+}
+@media screen and (max-width: 500px){
+     h2{
+        font-weight: bold;
+        font-size: 25px;
+        margin: 15px;
+    }
+    .equipment__button_danger{
+        margin: 0;
+    }
+}

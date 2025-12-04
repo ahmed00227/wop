@@ -1,0 +1,250 @@
+.tendersbox .container{
+    max-width: 1600px !important;
+    margin-top: -20px;
+    font-family: "Roboto-Regular", sans-serif;
+}
+aside{
+    margin: 0;
+    box-shadow: 10px 0 20px rgba(0,0,0, .2);
+    background-color: #fff;
+}
+.row_ultra{
+    margin-top: -20px;
+    display: none;
+}
+h2{
+    font-weight: bold;
+    text-align: center;
+    color: #0C5E8D;
+    font-size: 70px;
+    line-height: 82px;
+}
+h3{
+    font-family: "Roboto-Regular";
+    font-style: normal;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 28px;
+}
+p{
+    font-family: "Roboto-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 23px;
+}
+.row{
+    margin-top: 20px !important;
+}
+main{
+    padding: 34px 70px 50px 70px;
+    text-align: justify;
+    font-family: "Roboto-Regular", sans-serif;
+}
+.input {
+    border: 1px solid #0C5E8D;
+    box-sizing: border-box;
+    border-radius: 200px;
+    padding: 10px 32px 8px;
+    margin-right: 24px;
+    width: 100%;
+}
+.input::placeholder{
+    color: #548EB4;
+    font-size: 20px;
+}
+.btn{
+    border-radius: 200px;
+    width: 100%;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-weight: normal;
+}
+.btn-primary{
+    background-color: #0A4073;
+    font-size: 20px;
+    line-height: 27px;
+    box-shadow: 0 5px 10px #00000033;
+}
+.btn-danger{
+    font-size: 15px;
+    line-height: 20px;
+    margin-bottom: 10px;
+}
+.trend__nav{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+.trend__link{
+    color: #000;
+    font-size: 20px;
+    line-height: 27px;
+}
+.trend__link_active{
+    font-weight: bold;
+}
+.input-group-prepend .btn{
+    border-radius: 0;
+    border: 1px solid #0C5E8D44;
+    color: #0C5E8D;
+}
+.input-group-prepend{
+    width: 100% !important;
+    flex-direction: row-reverse;
+}
+.table{
+    padding: 28px 35px;
+    border: 1px solid #0C5E8D44;
+    border-radius: 5px;
+}
+.table__row{
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    border-bottom: 1px solid #0C5E8D44;
+    padding: 14px 0;
+}
+.table__row_last{
+    border: none;
+    flex-direction: row-reverse;
+}
+.row__type{
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 23px;
+}
+.row__value{
+    width: 50%;
+    font-size: 15px;
+    line-height: 18px;
+}
+.row__value p{
+    font-size: 15px;
+}
+.table__row .btn{
+    border: none;
+    border-radius: 200px !important;
+    max-width: 150px;
+}
+.table__row .btn-danger{
+    color: #fff;
+    font-size: 15px;
+    line-height: 20px;
+}
+.paginator{
+    display: flex;
+    justify-content: center;
+}
+.paginator__entry{
+    color: #0C5E8D;
+    font-size: 13px;
+    line-height: 18px; 
+    text-align: center;
+    padding: 7px 12px;
+    border: 1px solid #0C5E8D;
+    border-radius: 100%;
+    margin-left: 20px;
+}
+.paginator__entry_dots{
+    font-weight: bold;
+    font-size: 30px;
+    border: none;
+}
+.aside__container{
+    padding-top: 372px;
+}
+.notices{
+    border: 1px solid #0C5E8D44;
+    border-radius: 21px;
+    padding: 0;
+    margin-bottom: 50px;
+}
+.notices__head{
+    background-color: #0C5E8D;
+    padding: 18px 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    font-size: 15px;
+    line-height: 18px;
+}
+.notices__head::before{
+    position: absolute;
+    left: 25px;
+    content: url(../images/globe.svg);
+    color: #fff;
+}
+.notices__head::after{
+    position: absolute;
+    content: url(../images/arrow-down.svg);
+    right: 40px;
+}
+.notices__table{
+    padding: 18px;
+    width: 100%;
+}
+.notices__table .table__row{
+    border-bottom: 1px solid #0C5E8D;
+    font-size: 13px;
+    line-height: 15px;    
+}
+.trend__nav, .nav__button{
+    margin-top: 30px;
+}
+
+.aside__button{
+    border-radius: 5px;
+    border-color: #0C5E8D;
+    color: #0C5E8D;
+    width: 100%;
+    font-size: 10px;
+    line-height: 20px;
+    display: none;
+}
+.tenders__input{
+    display: flex;
+    justify-content: space-between;
+}
+.tenders__input div{
+    flex-grow: 1;
+    text-align: left;
+}
+.tenders__input div .btn{
+    border-radius: 0;
+    color: #0C5E8D;
+    border-color: #0C5E8D;
+    width: 100%;
+}
+.tenders__input div .dropdown-menu {
+    position: absolute;
+    left: 0;
+    flex-shrink: 10;
+}
+@media screen and (max-width: 992px){
+    .row_ultra{
+        display: flex;
+    }
+    p{
+        font-size: 15px;
+        line-height: 18px;
+    }
+    aside{
+        position: absolute !important;
+        display: none;
+        z-index: 100000;
+    }
+    .aside__container{
+        padding: 0;
+    }
+    .tenders__input{
+        flex-direction: column !important;
+    }
+    .tenders__input .btn{
+        font-size: 18px;
+        line-height: 21px;
+        padding: 21px 39px;
+    }
+    .aside__button{
+        display: block;
+        visibility: visible;
+    }
+}

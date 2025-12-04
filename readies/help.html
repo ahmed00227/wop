@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,100&family=Open+Sans:wght@400;600;700&family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/index.css">
+    <link rel="stylesheet" href="assets/flags.css">
+    <link rel="stylesheet" href="plugins/boostrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/slick-master/slick.css">
+    <!-- header/footer -->
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="assets/header.css">
+    <!-- header/footer -->
+    <!--link rel="stylesheet" href="plugins/slick-master/slick-theme.css"-->
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+  <div class="header__wrapper _wrapper">
+    <div class="header__content">
+      <div class="header__container">
+      <picture><img src="images/logo.png" class="header__logo"></picture>
+      <div class="header__main">
+      <div class="header__title">
+        WORLDWIDE OIL PORTAL
+      </div>
+      <form action="" method="get" class="header__search-forms">
+        <input type="search" name="search" placeholder="Search">
+      </form>
+      <nav class="header__menu">
+        <ul class="header__list">
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Home</a></li>
+          <div class="hiddenMenu hiddenMenu_1">
+            <li class="header__item hide"><a href="#" class="header__link">About us</a></li>
+          </div>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Sale</a></li>
+          <div class="hiddenMenu hiddenMenu_2">
+            <li class="header__item hide"><a href="#" class="header__link">Equipment for Sale</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Business for Sale</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Rent</a></li>
+          <li class="header__item"><a href="#" class="header__link">Service</a></li>
+          <li class="header__item"><a href="#" class="header__link">Tender</a></li>
+          <li class="header__item"><a href="#" class="header__link">Auction</a></li>
+          <li class="header__item"><a href="#" class="header__link">Stocks</a></li>
+          <li class="header__item"><a href="#" class="header__link">Investments</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Job portal</a></li>
+          <div class="hiddenMenu hiddenMenu_3">
+            <li class="header__item hide"><a href="#" class="header__link">Job</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Freelance</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">News</a></li>
+          <li class="header__item"><a href="#" class="header__link">Branches</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Partnership</a></li>
+          <div class="hiddenMenu hiddenMenu_4">
+            <li class="header__item hide"><a href="#" class="header__link">My links</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Results</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">About the program</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Contacts</a></li>
+          <li class="header__item"><a href="#" class="header__link">Forum</a></li>
+        </ul>
+      </nav>
+      </div>
+      </div>
+      <div class="header__user user">
+        <a href="#" class="user__button">
+          <picture><source srcset="images/icons/icons.svg#user" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </a>
+      </div>
+      <div class="header__burger burger">
+       <div class="burger__button">
+         <picture><source srcset="images/icons/icons.svg#burger" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </div>
+        <ul class="burger__list">
+          <li class="burger__item"><a href="#" class="burger__link">Home</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">About us</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Equipment for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Business for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Rent</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Service</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Tender</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Auction</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Stocks</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Investments</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Job</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Freelance</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">News</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Branches</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Contacts</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="header__info">
+      <div class="header__toggle-buttons">
+        <div class="header__language-picker">
+          <div class="header__current-language selector">
+              <i class="flag-GB"></i> EN
+          </div>
+          <div class="header__language-list">
+            <a href="#" class="lang"><i class="flag-GB"></i> EN</a>
+            <a href="#" class="lang"><i class="flag-AE"></i> AR</a>
+            <a href="#" class="lang"><i class="flag-FR"></i> FR</a>
+            <a href="#" class="lang"><i class="flag-RU"></i> RU</a>
+          </div>
+        </div>
+        <div class="header__account-buttons">
+          <a href="#" class="header__acount-link">Login</a>
+          <span class="header__line">|</span>
+          <div class="header__acount-link selector">Register</div>
+          <div class="header__account-content">
+            <a href="#" class="aact User">User</a>
+            <a href="#" class="aact Comapny">Company</a>
+          </div>
+        </div>
+      </div>
+      <div class="header__text">
+        <div class="header__info-word">
+          REGISTERED
+        </div>
+        <div class="header__statistics">
+          Companies: 20 from 9 countries<br>Users: 48 from 13 countries<br>Online: 1
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- REDAEH -->
+<div class="help">
+<h1>Help</h1>
+
+<section class="search_section">
+  <h2>Hello, how we can help you?</h2>
+  <div class="search">
+    <input type="search" placeholder="Ask a question...">
+    <button type="submit">Search</button>
+  </div>
+
+  <p class="or">or choose a category to quickly find the help you need</p>
+
+    <div class="item_container">
+
+      <div id="item_1" class="item help_item active">
+        <img class="img-svg" src="images/help_1.svg" alt="">
+        <p class="item_text">Getting started</p>
+      </div>
+
+      <div id="item_2" class="item help_item">
+        <img class="img-svg" src="images/help_2.svg" alt="">
+        <p class="item_text">Pricing & Plans</p>
+      </div>
+
+      <div id="item_3" class="item help_item">
+        <img class="img-svg" src="images/help_3.svg" alt="">
+        <p class="item_text">Sales Question</p>
+      </div>
+
+      <div id="item_4" class="item help_item">
+        <img class="img-svg" src="images/help_4.svg" alt="">
+        <p class="item_text">Usage Guides</p>
+      </div>
+
+    </div>
+
+</section>
+
+<section id="section_spoiler_1" class="section_spoiler active">
+  <h2>Getting started</h2>
+  <p class="header_text">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+
+  <div class="container">
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 1_1<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+    
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 1_2<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 1_3<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 1_4<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 1_5<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+  </div>
+</section>
+
+<section id="section_spoiler_2" class="section_spoiler">
+  <h2>Pricing plans</h2>
+  <p class="header_text">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+
+  <div class="container">
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 2_1<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+    
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 2_2<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 2_3<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 2_4<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 2_5<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+  </div>
+</section>
+
+<section id="section_spoiler_3" class="section_spoiler">
+  <h2>Sales Question</h2>
+  <p class="header_text">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+
+  <div class="container">
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 3_1<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+    
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 3_2<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 3_3<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 3_4<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 3_5<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+  </div>
+</section>
+
+<section id="section_spoiler_4" class="section_spoiler">
+  <h2>Usage Guides</h2>
+  <p class="header_text">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+
+  <div class="container">
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 4_1<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+    
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 4_2<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 4_3<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 4_4<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+
+    <div class="spoiler disabled">
+      <div class="spoiler_head">Purchasing processs 4_5<img class="inactive" src="images/+.svg"><img class="active" src="images/-.svg"></div>
+      <div class="spoiler_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+    </div>
+  </div>
+</section>
+
+</div>
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="footer_main">
+        <div>
+            <div>
+                <p class="footer_title">Information</p><br>
+                <p><a href="#">Home</a></p>
+                <p><a href="#">Equipment for sale</a></p>
+                <p><a href="#">Equipment for rent</a></p>
+                <p><a href="#">Business for sale</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p class="footer_title">Contacts</p>
+                <p><a href="#">2323, Dubai, Jebel Ali</a><br><a href="#">+971506952288</a><br><a href="#">info@aligmail.com</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+</footer>
+<div class="footer__line">WORLDWIDE OIL PORTAL  2020</div>
+<!-- RETOOF -->
+<!-- Header Burger Script -->
+<script src="assets/script.min.js"></script>
+<!---->
+<script src="plugins/jquery/jquery-3.5.1.slim.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/boostrap/js/popper.min.js"></script>
+<script src="plugins/slick-master/slick.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+
+<script>
+  // Для SVG
+
+  $('img.img-svg').each(function(){
+  var $img = $(this);
+  var imgClass = $img.attr('class');
+  var imgURL = $img.attr('src');
+  $.get(imgURL, function(data) {
+    var $svg = $(data).find('svg');
+    if(typeof imgClass !== 'undefined') {
+      $svg = $svg.attr('class', imgClass+' replaced-svg');
+    }
+    $svg = $svg.removeAttr('xmlns:a');
+    if(!$svg.attr('viewBox') && $svg.attr('height') && $svg.attr('width')) {
+      $svg.attr('viewBox', '0 0 ' + $svg.attr('height') + ' ' + $svg.attr('width'))
+    }
+    $img.replaceWith($svg);
+  }, 'xml');
+});
+
+  // Для SVG
+
+  $('#item_1').on('click', function () {
+    $('.help_item').removeClass('active');
+    $('#item_1').addClass('active');
+
+    $('.section_spoiler').removeClass('active');
+    $('#section_spoiler_1').addClass('active');
+  });
+
+  $('#item_2').on('click', function () {
+    $('.help_item').removeClass('active');
+    $('#item_2').addClass('active');
+
+    $('.section_spoiler').removeClass('active');
+    $('#section_spoiler_2').addClass('active');
+  });
+
+  $('#item_3').on('click', function () {
+    $('.help_item').removeClass('active');
+    $('#item_3').addClass('active');
+
+    $('.section_spoiler').removeClass('active');
+    $('#section_spoiler_3').addClass('active');
+  });
+
+  $('#item_4').on('click', function () {
+    $('.help_item').removeClass('active');
+    $('#item_4').addClass('active');
+
+    $('.section_spoiler').removeClass('active');
+    $('#section_spoiler_4').addClass('active');
+  });
+
+
+
+  $(document).ready(function(){
+	$('.spoiler_head').click(function(){
+		$(this).parents('.spoiler').toggleClass("active").find('.spoiler_body').slideToggle();
+	})
+  })
+</script>
+
+
+</body>
+</html>

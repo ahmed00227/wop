@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,100&family=Open+Sans:wght@400;600;700&family=Roboto&display=swap"
+          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100,300,500,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/flags.css">
+    <link rel="stylesheet" href="plugins/boostrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/slick-master/slick.css">
+    <!-- header/footer -->
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="assets/header.css">
+    <link rel="stylesheet" href="assets/style-business.css">
+    <!-- header/footer -->
+    <!--link rel="stylesheet" href="plugins/slick-master/slick-theme.css"-->
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header__wrapper _wrapper">
+        <div class="header__content">
+            <div class="header__container">
+                <picture><img src="images/logo.png" class="header__logo"></picture>
+                <div class="header__main">
+                    <div class="header__title">
+                        WORLDWIDE OIL PORTAL
+                    </div>
+                    <form action="" method="get" class="header__search-forms">
+                        <input type="search" name="search" placeholder="Search">
+                    </form>
+                    <nav class="header__menu">
+                        <ul class="header__list">
+                            <li class="header__item miniSel"><a href="#" class="header__link selector">Home</a></li>
+                            <div class="hiddenMenu hiddenMenu_1">
+                                <li class="header__item hide"><a href="#" class="header__link">About us</a></li>
+                            </div>
+                            <li class="header__item miniSel"><a href="#" class="header__link selector">Sale</a></li>
+                            <div class="hiddenMenu hiddenMenu_2">
+                                <li class="header__item hide"><a href="#" class="header__link">Equipment for Sale</a>
+                                </li>
+                                <li class="header__item hide"><a href="#" class="header__link">Business for Sale</a>
+                                </li>
+                            </div>
+                            <li class="header__item"><a href="#" class="header__link">Rent</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Service</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Tender</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Auction</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Stocks</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Investments</a></li>
+                            <li class="header__item miniSel"><a href="#" class="header__link selector">Job portal</a>
+                            </li>
+                            <div class="hiddenMenu hiddenMenu_3">
+                                <li class="header__item hide"><a href="#" class="header__link">Job</a></li>
+                                <li class="header__item hide"><a href="#" class="header__link">Freelance</a></li>
+                            </div>
+                            <li class="header__item"><a href="#" class="header__link">News</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Branches</a></li>
+                            <li class="header__item miniSel"><a href="#" class="header__link selector">Partnership</a>
+                            </li>
+                            <div class="hiddenMenu hiddenMenu_4">
+                                <li class="header__item hide"><a href="#" class="header__link">My links</a></li>
+                                <li class="header__item hide"><a href="#" class="header__link">Results</a></li>
+                                <li class="header__item hide"><a href="#" class="header__link">About the program</a>
+                                </li>
+                            </div>
+                            <li class="header__item"><a href="#" class="header__link">Contacts</a></li>
+                            <li class="header__item"><a href="#" class="header__link">Forum</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="header__user user">
+                <a href="#" class="user__button">
+                    <picture>
+                        <source srcset="images/icons/icons.svg#user" type="image/webp">
+                        <img src="images/icons/icons.svg"></picture>
+                </a>
+            </div>
+            <div class="header__burger burger">
+                <div class="burger__button">
+                    <picture>
+                        <source srcset="images/icons/icons.svg#burger" type="image/webp">
+                        <img src="images/icons/icons.svg"></picture>
+                </div>
+                <ul class="burger__list">
+                    <li class="burger__item"><a href="#" class="burger__link">Home</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">About us</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Equipment for sale</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Business for sale</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Rent</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Service</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Tender</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Auction</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Stocks</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Investments</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Job</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Freelance</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">News</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Branches</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Contacts</a></li>
+                    <li class="burger__item"><a href="#" class="burger__link">Forum</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="header__info">
+            <div class="header__toggle-buttons">
+                <div class="header__language-picker">
+                    <div class="header__current-language selector">
+                        <i class="flag-GB"></i> EN
+                    </div>
+                    <div class="header__language-list">
+                        <a href="#" class="lang"><i class="flag-GB"></i> EN</a>
+                        <a href="#" class="lang"><i class="flag-AE"></i> AR</a>
+                        <a href="#" class="lang"><i class="flag-FR"></i> FR</a>
+                        <a href="#" class="lang"><i class="flag-RU"></i> RU</a>
+                    </div>
+                </div>
+                <div class="header__account-buttons">
+                    <a href="#" class="header__acount-link">Login</a>
+                    <span class="header__line">|</span>
+                    <div class="header__acount-link selector">Register</div>
+                    <div class="header__account-content">
+                        <a href="#" class="aact User">User</a>
+                        <a href="#" class="aact Comapny">Company</a>
+                    </div>
+                </div>
+            </div>
+            <div class="header__text">
+                <div class="header__info-word">
+                    REGISTERED
+                </div>
+                <div class="header__statistics">
+                    Companies: 20 from 9 countries<br>Users: 48 from 13 countries<br>Online: 1
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- REDAEH -->
+<div class="business">
+    <div class="container">
+        <div class="row" business__button>
+            <aside class="col-lg-3 col-sm-12" id="aside0">
+                <button class="aside__showbutton aside__showbutton_close equipment__button_outline_primary btn bth-outline-primary"
+                        id="asidebtn01">Close
+                </button>
+                <div class="aside__options">
+                    <div class="aside__search">
+                        <input class="aside__field field_search" placeholder="Search keyword">
+                    </div>
+                    <div class="aside__dropdown_menu dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <a class="dropdown-item" href="#">Action</a>
+                        <a class="dropdown-item" href="#">Another action</a>
+                        <a class="dropdown-item" href="#">Something else here</a>
+                    </div>
+                    <p class="aside__text">
+                        Category
+                    </p>
+                    <div class="aside__dropdown dropdown">
+                        <button class="aside__field btn btn-secondary" type="button" id="dropdownMenuButton"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Select category
+                        </button>
+                        <div class="aside__dropdown_menu dropdown-menu" aria-labelledby="dropdownMenuButton">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                        </div>
+                    </div>
+                    <button type="button" class="equipment__button equipment__button_primary btn btn-primary">Search
+                    </button>
+                    <button type="button"
+                            class="equipment__button equipment__button_secondary btn btn-secondary">Reset
+                    </button>
+                </div>
+            </aside>
+            <main class="col-lg-9">
+                <button class="aside__showbutton business__button_outline_primary btn bth-outline-primary"
+                        id="asidebtn0">Filter
+                </button>
+                <h2>Business for Sale</h2>
+                <div class="container">
+                    <div class="row">
+                        <div class="main__view col-lg-4">
+                            <div class="view-as">View as: <img class="view__img" id="view-as-grid"
+                                                               src="images/grid-view.svg" alt=""> <img class="view__img"
+                                                                                                       id="view-as-lines"
+                                                                                                       src="images/line-view.svg"
+                                                                                                       alt=""></div>
+                            <span class="showing">Showing 1-2 of 2 items in 1 pages</span>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="business__container">
+                                <section class="main__section">
+                                    <div class="row">
+                                        <div class="col-md-7 col-12 business__info">
+                                            <div class="business__city">
+                                                Moscow, Russia
+                                                <div class="flag-RU"></div>
+                                            </div>
+                                            <div class="business__img">
+                                                <img src="images/equipment.svg" alt="">
+                                            </div>
+                                            <div class="business__description">
+                                                <h3>
+                                                    Manufacturer Of Patented Natural Resources Exploration Device Technology
+                                                </h3>
+                                                <p>
+                                                    The company is both a manufacturer and distributor for the patented seismoelectric instruments used for oil, gas, and groundwater exploration. This technology is used to quantify oil, gas, and groundw...
+                                                </p>
+                                                <div class="description__link">
+                                                    <a href="#">More details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6 business__details">
+                                            <div class="business__detail">
+                                                Asking Price: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Revenue: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Cash flow: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Lease: <strong>On request</strong>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 col-6 business__buttons">
+                                            <a href="#" class="business__button business__button_danger">Contact seller</a>
+                                            <a href="#" class="business__button business__button_primary">Save</a>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section class="main__section">
+                                    <div class="row">
+                                        <div class="col-md-7 col-12 business__info">
+                                            <div class="business__city">
+                                                Moscow, Russia
+                                                <div class="flag-RU"></div>
+                                            </div>
+                                            <div class="business__img">
+                                                <img src="images/equipment.svg" alt="">
+                                            </div>
+                                            <div class="business__description">
+                                                <h3>
+                                                    Manufacturer Of Patented Natural Resources Exploration Device Technology
+                                                </h3>
+                                                <p>
+                                                    The company is both a manufacturer and distributor for the patented seismoelectric instruments used for oil, gas, and groundwater exploration. This technology is used to quantify oil, gas, and groundw...
+                                                </p>
+                                                <div class="description__link">
+                                                    <a href="#">More details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-12 business__details">
+                                            <div class="business__detail">
+                                                Asking Price: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Revenue: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Cash flow: <strong>On request</strong>
+                                            </div>
+                                            <div class="business__detail">
+                                                Lease: <strong>On request</strong>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 col-12 business__buttons">
+                                            <a href="#" class="business__button business__button_danger">Contact seller</a>
+                                            <a href="#" class="business__button business__button_primary">Save</a>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</div>
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer_main">
+            <div>
+                <div>
+                    <p class="footer_title">Information</p><br>
+                    <p><a href="#">Home</a></p>
+                    <p><a href="#">Equipment for sale</a></p>
+                    <p><a href="#">Equipment for rent</a></p>
+                    <p><a href="#">Business for sale</a></p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <p><a href="#">Join Auction</a></p>
+                    <p><a href="#">Auctions Calendar</a></p>
+                    <p><a href="#">Watch list</a></p>
+                    <p><br><a href="#">Oli well Drilling services</a></p>
+                    <p><a href="#">Equipment repair services</a></p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <p><a href="#">Join Auction</a></p>
+                    <p><a href="#">Auctions Calendar</a></p>
+                    <p><a href="#">Watch list</a></p>
+                    <p><br><a href="#">Oli well Drilling services</a></p>
+                    <p><a href="#">Equipment repair services</a></p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <p class="footer_title">Contacts</p>
+                    <p><a href="#">2323, Dubai, Jebel Ali</a><br><a href="#">+971506952288</a><br><a
+                            href="#">info@aligmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="footer__line">WORLDWIDE OIL PORTAL 2020</div>
+
+<!-- RETOOF -->
+<!-- Header Burger Script -->
+<script src="assets/script.min.js"></script>
+<!---->
+
+<script src="plugins/jquery/jquery-3.5.1.slim.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/boostrap/js/popper.min.js"></script>
+<script src="plugins/slick-master/slick.min.js"></script>
+</body>
+</html>

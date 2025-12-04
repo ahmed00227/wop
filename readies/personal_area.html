@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,100&family=Open+Sans:wght@400;600;700&family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/index.css">
+    <link rel="stylesheet" href="assets/flags.css">
+    <link rel="stylesheet" href="plugins/boostrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/slick-master/slick.css">
+    <!-- header/footer -->
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="assets/header.css">
+    <!-- header/footer -->
+    <!--link rel="stylesheet" href="plugins/slick-master/slick-theme.css"-->
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+  <div class="header__wrapper _wrapper">
+    <div class="header__content">
+      <div class="header__container">
+      <picture><img src="images/logo.png" class="header__logo"></picture>
+      <div class="header__main">
+      <div class="header__title">
+        WORLDWIDE OIL PORTAL
+      </div>
+      <form action="" method="get" class="header__search-forms">
+        <input type="search" name="search" placeholder="Search">
+      </form>
+      <nav class="header__menu">
+        <ul class="header__list">
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Home</a></li>
+          <div class="hiddenMenu hiddenMenu_1">
+            <li class="header__item hide"><a href="#" class="header__link">About us</a></li>
+          </div>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Sale</a></li>
+          <div class="hiddenMenu hiddenMenu_2">
+            <li class="header__item hide"><a href="#" class="header__link">Equipment for Sale</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Business for Sale</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Rent</a></li>
+          <li class="header__item"><a href="#" class="header__link">Service</a></li>
+          <li class="header__item"><a href="#" class="header__link">Tender</a></li>
+          <li class="header__item"><a href="#" class="header__link">Auction</a></li>
+          <li class="header__item"><a href="#" class="header__link">Stocks</a></li>
+          <li class="header__item"><a href="#" class="header__link">Investments</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Job portal</a></li>
+          <div class="hiddenMenu hiddenMenu_3">
+            <li class="header__item hide"><a href="#" class="header__link">Job</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Freelance</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">News</a></li>
+          <li class="header__item"><a href="#" class="header__link">Branches</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Partnership</a></li>
+          <div class="hiddenMenu hiddenMenu_4">
+            <li class="header__item hide"><a href="#" class="header__link">My links</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Results</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">About the program</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Contacts</a></li>
+          <li class="header__item"><a href="#" class="header__link">Forum</a></li>
+        </ul>
+      </nav>
+      </div>
+      </div>
+      <div class="header__user user">
+        <a href="#" class="user__button">
+          <picture><source srcset="images/icons/icons.svg#user" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </a>
+      </div>
+      <div class="header__burger burger">
+       <div class="burger__button">
+         <picture><source srcset="images/icons/icons.svg#burger" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </div>
+        <ul class="burger__list">
+          <li class="burger__item"><a href="#" class="burger__link">Home</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">About us</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Equipment for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Business for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Rent</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Service</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Tender</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Auction</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Stocks</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Investments</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Job</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Freelance</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">News</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Branches</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Contacts</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="header__info">
+      <div class="header__toggle-buttons">
+        <div class="header__language-picker">
+          <div class="header__current-language selector">
+              <i class="flag-GB"></i> EN
+          </div>
+          <div class="header__language-list">
+            <a href="#" class="lang"><i class="flag-GB"></i> EN</a>
+            <a href="#" class="lang"><i class="flag-AE"></i> AR</a>
+            <a href="#" class="lang"><i class="flag-FR"></i> FR</a>
+            <a href="#" class="lang"><i class="flag-RU"></i> RU</a>
+          </div>
+        </div>
+        <div class="header__account-buttons">
+          <a href="#" class="header__acount-link">Login</a>
+          <span class="header__line">|</span>
+          <div class="header__acount-link selector">Register</div>
+          <div class="header__account-content">
+            <a href="#" class="aact User">User</a>
+            <a href="#" class="aact Comapny">Company</a>
+          </div>
+        </div>
+      </div>
+      <div class="header__text">
+        <div class="header__info-word">
+          REGISTERED
+        </div>
+        <div class="header__statistics">
+          Companies: 20 from 9 countries<br>Users: 48 from 13 countries<br>Online: 1
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- REDAEH -->
+<section class="personal_area">
+  <div class="part_1" id="part_1">
+    <div class="close" id="close"></div>
+    <div class="photo">
+      <img src="images/Group 97.png" alt="">
+      <div class="camera"><img src="images/camera.svg"></div>
+    </div>
+    <p class="name">Ivan Ivanov</p>
+    <p class="job">Product manager</p>
+    <div class="ellipse_container">
+      <div class="ellipse"><img src="images/mail (1) 1.svg" alt=""></div>
+      <div class="ellipse"><img src="images/phone.svg" alt=""></div>
+    </div>
+
+    <div class="subscribe">Subscribe</div>
+    <div class="jobs_container">
+      <a href="#">
+        <p class="jobs">Create Tender</p>
+      </a>
+      <a href="#">
+        <p class="jobs">Create Product</p>
+      </a>
+      <a href="#">
+        <p class="jobs">Business for sale</p>
+      </a>
+      <a href="#">
+        <p class="jobs">Load documents</p>
+      </a>
+      <a href="#">
+        <p class="jobs">Send requests</p>
+      </a>
+      <a href="#">
+        <p class="jobs">Account settings</p>
+      </a>
+      <div class="spoiler disabled">
+        <div class="spoiler_head">Worldwide Oil jobs<img class="inactive" src="images/next (1) 6.svg"><img class="active" src="images/next (1) 6.svg"></div>
+        <a class="spoiler_body" href="#">
+          <div>Job</div>
+          <div>Freelance</div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="part_2">
+    <div class="personal_area_menu">
+
+      <div class="personal_area_menu_item">
+        <p>You status is: company</p>
+        <img class="arrow" src="images/arrow.svg" alt="">
+      </div>
+
+      <div class="personal_area_menu_item">
+        <p>Your balance: $0</p>
+        <img class="arrow" src="images/arrow.svg" alt="">
+      </div>
+
+      <div class="personal_area_menu_item">
+        <img class="photo" src="images/Group 97.png" alt="">
+        <p>Ivan Ivanov</p>
+      </div>
+
+      <div class="personal_area_menu_item">
+        <img class="setting" src="images/settings 1.svg" alt="">
+        <p class="setting_text">Settings</p>
+      </div>
+
+    </div>
+
+    <div id="open_profile" class="photo_profile"><img src="images/user (3) 2.svg" alt=""></div>
+
+    <h1>You are welcome, Ivan!</h1>
+    <div class="personal_area_item">
+      <h2><span>Personal</span> information</h2>
+      <div class="item_container">
+        <div class="item">
+          <h3>First and last name</h3>
+          <p>Ivan Ivanov</p>
+        </div>
+
+        <div class="item">
+          <h3>Position</h3>
+          <p>Product manager</p>
+        </div>
+
+        <div class="item">
+          <h3>Company</h3>
+          <p>Worldwide Oil Ukraine</p>
+        </div>
+
+        <div class="item">
+          <h3>Birthday</h3>
+          <p>21.06.1975</p>
+        </div>
+
+        <div class="item">
+          <h3>Age</h3>
+          <p>45</p>
+        </div>
+
+        <div class="item">
+          <h3>Country</h3>
+          <p><img src="" alt=""> Ukraine</p>
+        </div>
+
+        <div class="item">
+          <h3>City</h3>
+          <p>Odessa</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="personal_area_item">
+      <h2><span>Contacts</span> </h2>
+      <div class="item_container">
+        <div class="item">
+          <h3>Work phone</h3>
+          <p>+380 99 023-42-54</p>
+        </div>
+
+        <div class="item">
+          <h3>Mobile phone</h3>
+          <p>+380 99 032-42-62</p>
+        </div>
+
+        <div class="item">
+          <h3>E-mail</h3>
+          <p>Kiev, st.Ukrainskaya,</br> 4, floor 10, room 201</p>
+        </div>
+
+        <div class="item">
+          <h3>Skype</h3>
+          <p>ivanov1975</p>
+        </div>
+
+        <div class="item">
+          <h3>Telegram</h3>
+          <p>@ivan1975</p>
+        </div>
+
+        <div class="item">
+          <h3>Whats Up</h3>
+          <p><img src="" alt="">+380 99 023-42-54</p>
+        </div>
+
+      </div>
+    </div>
+
+    <a href="#" class="change_information">Change information<img src="images/next (1) 4.png" alt=""></a>
+
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="footer_main">
+        <div>
+            <div>
+                <p class="footer_title">Information</p><br>
+                <p><a href="#">Home</a></p>
+                <p><a href="#">Equipment for sale</a></p>
+                <p><a href="#">Equipment for rent</a></p>
+                <p><a href="#">Business for sale</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p class="footer_title">Contacts</p>
+                <p><a href="#">2323, Dubai, Jebel Ali</a><br><a href="#">+971506952288</a><br><a href="#">info@aligmail.com</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+</footer>
+<div class="footer__line">WORLDWIDE OIL PORTAL  2020</div>
+<!-- RETOOF -->
+<!-- Header Burger Script -->
+<script src="assets/script.min.js"></script>
+<!---->
+
+<script src="plugins/jquery/jquery-3.5.1.slim.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/boostrap/js/popper.min.js"></script>
+<script src="plugins/slick-master/slick.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+
+<script>
+
+$('#open_profile').on('click', function () {
+  $('#part_1').addClass('left');
+});
+
+$('#close').on('click', function () {
+  $('#part_1').removeClass('left');
+});
+
+$(document).ready(function(){
+	$('.spoiler_head').click(function(){
+		$(this).parents('.spoiler').toggleClass("active").find('.spoiler_body').slideToggle();
+	})
+})
+</script>
+
+</body>
+</html>

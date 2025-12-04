@@ -1,0 +1,195 @@
+.sellstocksdox .container{
+    max-width: 1600px !important;
+    font-family: "Roboto", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+}
+.sellstocks .row{
+    margin-bottom: 0;
+}
+.sellstocksdox h2{
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    color: #0C5E8D;
+    font-size: 70px;
+    line-height: 82px;
+    margin-bottom: 40px;
+}
+.offers{
+    width: 100%;
+    text-align: right;
+    color: #0C5E8D;
+    margin-bottom: -22%;
+    margin-right: 22%;
+}
+.today{
+    text-align: right;
+}
+.today h3{
+    display: inline-block;
+    color: #0C5E8D;
+    font-size: 40px;
+    line-height: 47px;
+}
+.today h3::after{
+    content:"";
+    border-right: 3px solid #0C5E8D;
+    margin-left: 1rem;
+}
+.today date{
+    display: inline-block;
+    color: #000;
+    opacity: .6;
+    font-size: 20px;
+    line-height: 26px;
+}
+.you-have__stocks{
+    color: #0C5E8D;
+    font-size: 30px;
+    line-height: 35px;
+}
+.you-have__stocks::after{
+    display: inline-block;
+    content: url(right.svg);
+    margin-left: 10px;
+}
+
+.leaders-table{
+    border: 1px solid #C4C4C4;
+    border-radius: 5px 5px 0 0;
+    border-collapse: separate;
+    width: 100%;
+    margin-bottom: 40px;
+}
+.leaders-table tr{
+    border-bottom: 1px solid #c4c4c4;
+    padding: 11px;
+}
+.leaders-table th{
+    padding: 13px 0;
+    text-align: center;
+    opacity: 0.7;
+}
+.leaders-table th:not(:nth-child(6)){
+    border-right: 1px solid #00000044;
+}
+.leaders-table td{
+    text-align: center;
+}
+.naming__block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.leaders-table th{
+    background-color: #C4C4C4;
+}
+.leaders-table .td_good{
+    color: #14AE51;
+}
+.leaders-table date{
+    opacity: .6;
+    font-size: 15px;
+    line-height: 131.69%;
+}
+.leaders__buttons{
+    margin-left: 30px;
+}
+.leaders__buttons .btn{
+    width: 90px;
+    height: 37px;
+    border-radius: 10px;
+}
+.btn-secondary{
+    opacity: .5;
+}
+.btn-danger{
+    padding: 5px 50px !important;
+}
+.valies{
+    display: flex;
+    justify-content: space-between;
+    color: #000;
+    opacity: .4;
+}
+.least{
+    display: block;
+}
+.biggest{
+    display: block;
+}
+input[type=range]{
+    display: block;
+}
+
+input[type=range]{
+    background: #fff;
+}
+input[type=range]::-moz-range-thumb {
+  height: 8px;
+  width: 8px;
+  background: #000;
+}
+
+input[type=range]::-moz-range-track {
+  width: 100%;
+  height: 1px;
+  background: #000;
+}
+
+.paginator{
+    display: flex;
+    justify-content: center;
+}
+.paginator__entry{
+    color: #0C5E8D;
+    font-size: 13px;
+    line-height: 18px; 
+    text-align: center;
+    padding: 7px 12px;
+    border: 1px solid #0C5E8D;
+    border-radius: 100%;
+    margin-left: 20px;
+}
+.paginator__entry_dots{
+    font-weight: bold;
+    font-size: 30px;
+    border: none;
+}
+.notinmin{
+    display: auto;
+}
+.paginator{
+    margin-bottom: 40px;
+}
+
+@media screen and (max-width: 700px){
+    h2{
+        font-size: 45px;
+        border: none;
+    }
+    .today{
+        font-size: 30px;
+    }
+    .you-have{
+        font-size: 20px;
+    }
+    .container{
+        font-size: 18px;
+    }
+    .today{
+        text-align: center;
+        margin-top: 5%;
+    }
+    .notinmin{
+        display: none;
+        visibility: hidden;
+    }
+    table{
+        font-size: 10px;
+    }
+    img{
+        height: 25px;
+        width: 16px;
+    }
+}

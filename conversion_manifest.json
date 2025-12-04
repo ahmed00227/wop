@@ -1,0 +1,170 @@
+{
+  "404": {
+    "component": "404View",
+    "path": "/404"
+  },
+  "Under construction": {
+    "component": "UnderConstructionView",
+    "path": "/Under construction"
+  },
+  "about": {
+    "component": "AboutView",
+    "path": "/about"
+  },
+  "admin_panel": {
+    "component": "AdminPanelView",
+    "path": "/admin_panel"
+  },
+  "auction": {
+    "component": "AuctionView",
+    "path": "/auction"
+  },
+  "branch": {
+    "component": "BranchView",
+    "path": "/branch"
+  },
+  "branches": {
+    "component": "BranchesView",
+    "path": "/branches"
+  },
+  "business_sale": {
+    "component": "BusinessSaleView",
+    "path": "/business_sale"
+  },
+  "buy_stocks": {
+    "component": "BuyStocksView",
+    "path": "/buy_stocks"
+  },
+  "contacts": {
+    "component": "ContactsView",
+    "path": "/contacts"
+  },
+  "drilling": {
+    "component": "DrillingView",
+    "path": "/drilling"
+  },
+  "equipment": {
+    "component": "EquipmentView",
+    "path": "/equipment"
+  },
+  "equipment_rent": {
+    "component": "EquipmentRentView",
+    "path": "/equipment_rent"
+  },
+  "equipment_sale": {
+    "component": "EquipmentSaleView",
+    "path": "/equipment_sale"
+  },
+  "forum": {
+    "component": "ForumView",
+    "path": "/forum"
+  },
+  "freelance": {
+    "component": "FreelanceView",
+    "path": "/freelance"
+  },
+  "freelance_1": {
+    "component": "Freelance1View",
+    "path": "/freelance_1"
+  },
+  "freelance_2": {
+    "component": "Freelance2View",
+    "path": "/freelance_2"
+  },
+  "help": {
+    "component": "HelpView",
+    "path": "/help"
+  },
+  "index": {
+    "component": "IndexView",
+    "path": "/"
+  },
+  "investment": {
+    "component": "InvestmentView",
+    "path": "/investment"
+  },
+  "job_customer": {
+    "component": "JobCustomerView",
+    "path": "/job_customer"
+  },
+  "job_freelancer": {
+    "component": "JobFreelancerView",
+    "path": "/job_freelancer"
+  },
+  "join_line": {
+    "component": "JoinLineView",
+    "path": "/join_line"
+  },
+  "links": {
+    "component": "LinksView",
+    "path": "/links"
+  },
+  "log_in": {
+    "component": "LogInView",
+    "path": "/log_in"
+  },
+  "logistic": {
+    "component": "LogisticView",
+    "path": "/logistic"
+  },
+  "news": {
+    "component": "NewsView",
+    "path": "/news"
+  },
+  "paid_services": {
+    "component": "PaidServicesView",
+    "path": "/paid_services"
+  },
+  "partnership": {
+    "component": "PartnershipView",
+    "path": "/partnership"
+  },
+  "personal_area": {
+    "component": "PersonalAreaView",
+    "path": "/personal_area"
+  },
+  "purse": {
+    "component": "PurseView",
+    "path": "/purse"
+  },
+  "reg_com_1": {
+    "component": "RegCom1View",
+    "path": "/reg_com_1"
+  },
+  "reg_com_2": {
+    "component": "RegCom2View",
+    "path": "/reg_com_2"
+  },
+  "reg_user_1": {
+    "component": "RegUser1View",
+    "path": "/reg_user_1"
+  },
+  "reg_user_2": {
+    "component": "RegUser2View",
+    "path": "/reg_user_2"
+  },
+  "results": {
+    "component": "ResultsView",
+    "path": "/results"
+  },
+  "search_job": {
+    "component": "SearchJobView",
+    "path": "/search_job"
+  },
+  "sell_stocks": {
+    "component": "SellStocksView",
+    "path": "/sell_stocks"
+  },
+  "service": {
+    "component": "ServiceView",
+    "path": "/service"
+  },
+  "tenders": {
+    "component": "TendersView",
+    "path": "/tenders"
+  },
+  "сoming_soon": {
+    "component": "СomingSoonView",
+    "path": "/сoming_soon"
+  }
+}

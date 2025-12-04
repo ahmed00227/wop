@@ -1,0 +1,307 @@
+@font-face {
+	font-family: 'Roboto-Regular';
+	src: url('../fonts/Roboto-Regular.ttf');
+}
+
+.log_in .container {
+	text-align: center;
+}
+
+.log_in h1 {
+	font-family: 'Roboto-Regular';
+	font-size: 70px;
+	font-weight: bold;
+	letter-spacing: 2px;
+	margin-top: 25px;
+	color: #0C5E8D;
+}
+
+.iti {
+	margin-bottom: 15px;
+	width: 100%;
+}
+
+.iti__selected-flag {
+	padding: 0 6px 4px 0px;
+}
+
+.log_in .log_in_form {
+	margin: 105px auto;
+	width: 350px;
+}
+
+.log_in .log_in_form .container_header_form {
+	display: flex;
+	justify-content: space-around;
+}
+
+.log_in .log_in_form .container_header_form .header_form {
+	font-family: 'Roboto-Regular';
+	font-size: 21px;
+	font-weight: bold;
+	color: #0C5E8D;
+	text-decoration: none;
+}
+
+.log_in .log_in_form .container_header_form .underline {
+	border-bottom: 2px solid #0C5E8D;
+	cursor: default;
+}
+
+.log_in .log_in_form form {
+	text-align: left;
+}
+
+.log_in .log_in_form form p {
+	font-family: 'Roboto-Regular';
+	color: #0c5e8d88;
+	margin-bottom: 0;
+	font-size: 13px;
+}
+
+.register_as {
+	margin-bottom: 20px;
+	font-family: 'Roboto-Regular';
+	color: #0c5e8d88;
+}
+
+.register_as .block_title {
+	position: relative;
+	border-bottom: 1px solid #0c5e8d88;
+}
+
+.register_as .block_title img {
+	position: absolute;
+	right: 5px;
+	top: 5px;
+}
+
+.register_as .block_body {
+	display: none;
+}
+
+.register_as .block_body a {
+	text-decoration: none;
+	color: #0c5e8d88;
+}
+
+.register_as.active .block_body {
+	display: block;
+}
+
+
+.register_as.disabled .block_title .active {
+	display: none;
+}
+
+.register_as.active .block_title .active {
+	display: block;
+}
+
+.register_as.active .block_title .inactive {
+	display: none;
+}
+
+.log_in .log_in_form input[type="text"] {
+	width: 100%;
+	border: none;
+	outline: none;
+	border-bottom: 1px solid #0c5e8d88;
+	color: #0c5e8d;
+	margin-bottom: 20px;
+}
+
+.log_in .log_in_form input.password {
+	margin-bottom: 0;
+}
+
+.log_in .log_in_form input::placeholder {
+	color: #0c5e8d88;
+	font-size: 13px;
+}
+
+.log_in .log_in_form .step {
+	display: flex;
+	justify-content: space-between;
+}
+
+.log_in .log_in_form .step span {
+	width: 46%;
+	height: 1px;
+	background-color: #0c5e8d88;
+	display: block;
+	margin-top: 5px;
+}
+
+.log_in .log_in_form .step span.active_step {
+	background-color: #0C5E8D;
+}
+
+
+.log_in .log_in_form .custom_checkbox {
+	position: absolute;
+	z-index: -1;
+	opacity: 0;
+}
+
+.log_in .log_in_form .custom_checkbox + label {
+	display: inline-flex;
+	align-items: center;
+	user-select: none;
+	font-family: 'Roboto-Regular';
+	font-size: 14px;
+	color: #0c5e8d81;
+	margin-top: 11px;
+	cursor: pointer;
+}
+
+.log_in .log_in_form .custom_checkbox + label::before {
+	content: '';
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	flex-shrink: 0;
+	flex-grow: 0;
+	border: 1px solid #0c5e8d81;
+	margin-right: 0.5em;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: 50% 50%;
+}
+
+.log_in .log_in_form .custom_checkbox:checked + label::before {
+	background: #0C5E8D;
+	border-color: #0C5E8D;
+}
+
+
+.log_in .log_in_form button {
+	width: 100%;
+	height: 55px;
+	margin-top: 10px;
+	background: #EE3F3F;
+	color: #ffffff;
+	border: none;
+	outline: none;
+	font-family: 'Roboto-Regular';
+	font-size: 21px;
+}
+
+.log_in .log_in_form .forgot {
+	font-family: 'Roboto-Regular';
+	text-align: center;
+	margin-top: 13px;
+	display: block;
+	color: #0C5E8D;
+	text-decoration: none;
+}
+
+.log_in .log_in_form .forgot:hover {
+	opacity: 0.7;
+}
+
+.log_in .log_in_form .have_account {
+	font-family: 'Roboto-Regular';
+	display: block;
+	margin-top: 13px;
+	text-decoration: none;
+	color: #0C5E8D;
+}
+
+.log_in .log_in_form .have_account:hover {
+	opacity: 0.7;
+}
+
+.log_in .log_in_form .account_container {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 15px;
+}
+
+.log_in .log_in_form .account {
+	width: 98px;
+	height: 32px;
+	text-align: center;
+	font-family: 'Roboto-Regular';
+	font-size: 13px;
+	color: #ffffff;
+	padding-top: 6px;
+	line-height: 20px;
+}
+
+.log_in .log_in_form .account img {
+	margin-top: 3px;
+	margin-right: 8px;
+}
+
+.log_in .log_in_form .account_container a:nth-child(1) .account {
+	background-color: #FF6565;
+}
+
+.log_in .log_in_form .account_container a:nth-child(2) .account {
+	background-color: #3F67A4;
+}
+
+.log_in .log_in_form .account_container a:nth-child(3) .account {
+	background-color: #1691C6;
+}
+
+.log_in .container-img {
+	padding-top: 30px;
+	padding-bottom: 60px;
+}
+
+.log_in .container-img img {
+	vertical-align: top;
+	margin-right: 15px;
+	width: 20%;
+}
+
+
+.log_in .container-img img:nth-child(1) {
+	margin-top: 18%;
+}
+
+.log_in .container-img img:nth-child(3) {
+	margin-top: 7%;
+}
+
+.log_in .container-img img:nth-child(4) {
+	margin-top: 19%;
+}
+
+@media (max-width: 480px) {
+	.log_in h1 {
+		font-size: 40px;
+	}
+
+	.log_in .log_in_form {
+		margin: 5px auto;
+		width: 95%;
+	}
+
+	input[type="text"] {
+		font-size: 13px;
+		padding: 6px 0;
+	}
+
+	.log_in .log_in_form .custom_checkbox + label {
+		font-size: 13px;
+	}
+
+	.log_in .log_in_form .forgot {
+		font-size: 15px;
+	}
+
+	.log_in .log_in_form .account_container a {
+		width: 30%;
+	}
+
+	.log_in .log_in_form .account_container a .account {
+		width: 100%;
+	}
+
+	.log_in .container-img img {
+		margin-right: 5px;
+	}
+}

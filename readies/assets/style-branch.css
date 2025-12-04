@@ -1,0 +1,201 @@
+.branchbox .container{
+    max-width: 1600px !important;
+}
+p{
+    text-align: justify;
+    font-family: "Roboto-Regular", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 20px;
+    line-height: 25px;
+}
+.branchbox img{
+    margin: auto;
+    width: 100%;
+}
+.img_inline{
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+}
+
+.centered{
+    text-align: center;
+}
+h2, h3{
+    color: #0C5E8D;
+    font-family: "Roboto-Regular", sans-serif;
+    font-style: normal;
+    font-weight: bold;
+}
+h2{
+    font-size: 70px;
+    line-height: 82px;
+    text-align: center;
+}
+h3{
+    font-size: 60px;
+    line-height: 70px;
+    margin-top: 80px;
+    margin-bottom: 46px;
+}
+h3::after{
+    content: "";
+    display: block;
+    margin-top: 16px;
+    border: 1px solid #0C5E8D;
+    width: 111px;
+}
+.h_right{
+    text-align: right;
+}
+.h_right::after{
+    position: absolute;
+    right: 2%;
+}
+.h_yellow{
+    color: #EED23F;
+}
+.h_yellow::after{
+    border-color: #EED23F;
+}
+
+.ukranian{
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    width: 100%;
+}
+.person__card{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    background: linear-gradient(102.16deg, rgba(36, 142, 203, 0.96) 0%, #0C5E8D 98.92%);
+    border-radius: 10px;
+    padding: 41px 44px 25px 44px;
+    color: #fff;
+    font-family: "Roboto-Regular, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 23px 29px 0 0 #EED23F;
+}
+.person__card hr{
+    background-color: #F2F2F6;
+}
+.person__img{
+    margin-top: 30px;
+    margin-left: 0;
+    height: 304px;
+    width: 304px;
+}
+.person__img_mobile{
+    align-self: center;
+    margin-top: auto;
+    margin-right: 0;
+    display: none;
+}
+.person__name{
+    font-size: 50px;
+    line-height: 59px;
+    text-align: center;
+}
+.person__status{
+    font-style: italic;
+    font-weight: 300;
+    font-size: 25px;
+    line-height: 29px;
+    text-align: center;
+}
+.person__portal{
+    font-weight: 500;
+    font-size: 35px;
+    line-height: 41px;
+    text-align: center;
+}
+.person__address{
+    display: flex;
+}
+.person__address hr{
+    width: 100%;
+    margin-left: 0;
+    margin-right: 40px;
+}
+.address__type{
+    width: 18%;
+}
+.address__value{
+    display: flex;
+    align-items: center;
+}
+.address__type, .address__value{
+    font-family: "Roboto-Regular", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 22px;
+    line-height: 26px;
+    flex-shrink: 0;
+}
+
+
+@media screen and (max-width: 900px){
+    h2{
+        font-weight: bold;
+        font-size: 45px;
+        line-height: 53px;
+    }
+    h3, h4{
+        font-size: 30px;
+        line-height: 35px;
+        margin-bottom: 30px;
+    }
+    h3::after{
+        width: 61px;
+    }
+    p {
+        font-size: 13px;
+        line-height: 126.69%;
+    }
+    .img_inline{
+        width: 23px;
+        height: 23px;
+    }
+    .person__name{
+        font-size: 17px;
+        line-height: 20px;
+    }
+    .person__status{
+        font-size: 12px;
+        line-height: 14px;
+    }
+    .person__portal{
+        font-size: 15px;
+        line-height: 18px;
+    }
+    .address__type{
+        font-size: 15px;
+        line-height: 18px;
+    }
+    .address__value{
+        font-size: 15px;
+        line-height: 18px;
+    }
+    .person__card{
+        background-image: url(../images/ukrainemap.svg), linear-gradient(102.16deg, rgba(36, 142, 203, 0.96) 0%, #0C5E8D 98.92%);
+        background-size: 100% 100%;
+        box-shadow: 4px 8px 0 0 #EED23F;
+    }
+    .person__address hr{
+        opacity: 0;
+    }
+    .person__img{
+        width: 240px;
+        height: 203px;
+    }
+    .person__img_mobile{
+        display: inline-block;
+        width: 91px;
+        height: 91px;
+    }
+    
+}

@@ -1,0 +1,591 @@
+.jobline .container {
+	max-width: 100%;
+	font-family: "Roboto-Regular", sans-serif !important;
+	margin-top: -20px;
+}
+
+aside {
+	margin: 0;
+	visibility: visible;
+	box-shadow: 10px 0 20px rgba(0, 0, 0, .2);
+	background-color: #fff;
+}
+
+.aside__row {
+	display: none;
+}
+
+h2 {
+	font-weight: bold;
+	text-align: center;
+	color: #0C5E8D;
+	font-size: 70px;
+	line-height: 82px;
+}
+
+p {
+	font-family: "Roboto-Regular", sans-serif;
+	font-size: 20px;
+	line-height: 23px;
+}
+
+.row {
+	margin-top: 20px !important;
+}
+
+main {
+	padding: 34px 70px 50px 70px;
+	text-align: justify;
+	font-family: "Roboto-Regular", sans-serif;
+}
+
+.input {
+	display: block;
+	border: 1px solid #0C5E8D;
+	box-sizing: border-box;
+	border-radius: 200px;
+	padding: 10px 32px 8px;
+	margin-right: 24px;
+	max-width: 205px;
+	height: 35px;
+	background-color: #fff !important;
+	color: #0C5E8D !important;
+}
+
+.input:hover {
+	background-color: #fff;
+}
+
+.dropdown .show {
+	background-color: #fff;
+}
+
+.input::placeholder {
+	color: #548EB4;
+	font-size: 20px;
+}
+
+.btn {
+
+	border-radius: 1200px;
+	border: none;
+	font-size: 11px;
+	min-height: 30px;
+	display: inline-block;
+	text-align: center;
+	line-height: 30px;
+	width: 100%;
+	color: #fff;
+	margin-bottom: 10px;
+}
+
+.btn-primary {
+	background-color: #013655;
+	font-size: 11px;
+	line-height: 15px;
+	padding: 2px 0;
+	max-height: 22px;
+	max-width: 131px;
+
+}
+
+.btn-danger {
+	background-color: #DD4A4A;
+	font-size: 11px;
+	line-height: 15px;
+	padding: 2px 0;
+	max-height: 22px;
+	max-width: 131px;
+	margin-bottom: 5px;
+}
+
+.trend__nav {
+	display: flex;
+	justify-content: space-between;
+	margin: auto;
+}
+
+.trend__link {
+	color: #000;
+	font-size: 20px;
+	line-height: 27px;
+}
+
+.trend__link_active {
+	font-weight: bold;
+}
+
+.input-group-prepend .btn {
+	border-radius: 0;
+	border: 1px solid #0C5E8D44;
+	color: #0C5E8D;
+}
+
+.input-group-prepend {
+	width: 100% !important;
+	flex-direction: row-reverse;
+}
+
+.table {
+	padding: 28px 35px;
+	border: 1px solid #0C5E8D44;
+	border-radius: 5px;
+}
+
+.table__row {
+	display: flex;
+	justify-content: space-between;
+	text-align: left;
+	border-bottom: 1px solid #0C5E8D44;
+	padding: 14px 0;
+}
+
+.table__row_last {
+	border: none;
+	flex-direction: row-reverse;
+}
+
+.row__type {
+	font-weight: bold;
+	font-size: 20px;
+	line-height: 23px;
+}
+
+.row__value {
+	width: 50%;
+	font-size: 15px;
+	line-height: 18px;
+}
+
+.table__row .btn {
+	border: none;
+	border-radius: 200px !important;
+	max-width: 150px;
+}
+
+.table__row .btn-danger {
+	color: #fff;
+	font-size: 15px;
+	line-height: 20px;
+}
+
+.paginator {
+	display: flex;
+	justify-content: center;
+}
+
+.paginator__entry {
+	color: #0C5E8D;
+	font-size: 13px;
+	line-height: 18px;
+	text-align: center;
+	padding: 7px 12px;
+	border: 1px solid #0C5E8D;
+	border-radius: 100%;
+	margin-left: 20px;
+}
+
+.paginator__entry_dots {
+	font-weight: bold;
+	font-size: 30px;
+	border: none;
+}
+
+.aside__container {
+	display: flex;
+	flex-flow: column wrap;
+	align-items: center;
+	padding-top: 260px;
+	padding-bottom: 560px;
+	height: 100%;
+}
+
+.filter-full {
+	width: 100%;
+}
+
+.filer form {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.filter__label {
+	margin-left: 20px;
+	color: #0C5E8D;
+	margin-top: 10px;
+}
+
+.trend__nav, .nav__button {
+	margin-top: 30px;
+}
+
+.aside__button {
+	max-width: 55px;
+	max-height: 22px;
+	border-radius: 5px;
+	border-color: #0C5E8D;
+	color: #0C5E8D;
+	width: 100%;
+	font-size: 10px;
+	line-height: 10px;
+	display: none;
+}
+
+.aside__row {
+	display: none;
+}
+
+.tenders__input {
+	display: flex;
+	justify-content: space-between;
+}
+
+.tenders__input div {
+	flex-grow: 1;
+	text-align: left;
+}
+
+.tenders__input div .btn {
+	border-radius: 0;
+	color: #0C5E8D;
+	border-color: #0C5E8D;
+	width: 100%;
+}
+
+.tenders__input div .dropdown-menu {
+	position: absolute;
+	left: 0;
+	flex-shrink: 10;
+}
+
+.btn-form {
+	max-width: 75px;
+	background: #548EB4;
+	font-size: 11px;
+	margin-top: 20px;
+	padding: 3px 20px;
+	align-self: left;
+}
+
+.view-as {
+	font-size: 18px;
+	color: #013655;
+}
+
+.showing {
+	font-size: 18px;
+	color: #013655;
+}
+
+.post-showing {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 3%;
+	color: #013655;
+}
+
+.lot-grid {
+	font-size: 13px;
+	display: grid;
+	grid-template-rows: 1fr;
+	grid-template-columns: 170px repeat(7, minmax(10px, 1fr));
+	margin-bottom: 40px;
+	margin-top: 40px;
+}
+
+.lot-grid__head {
+	margin-bottom: 0;
+}
+
+.lot-grid__head {
+	display: none;
+}
+
+.lot-grid__head_first {
+	display: grid;
+}
+
+.lot-grid__head .lot__entity {
+	border: none;
+	padding: 5px;
+}
+
+.lot__entity {
+	position: relative;
+	border-top: 1px solid rgba(84, 142, 180, 0.5);
+	padding: 40px 0;
+	margin-top: -10px;
+	text-align: center;
+}
+
+.lot__entity::before {
+	display: none;
+	position: absolute;
+	top: -25px;
+	left: 38%;
+}
+
+.lot-grid_first .lot__entity::before {
+	display: block;
+
+}
+
+.entity_id::before {
+	content: '#Lot';
+}
+
+.entity_category::before {
+	content: 'Category';
+}
+
+.entity_location::before {
+	content: 'Location';
+}
+
+.entity_price::before {
+	content: 'Price';
+}
+
+.entity_start::before {
+	content: 'Start time';
+}
+
+.entity_end::before {
+	content: 'End time';
+}
+
+.lot__watchlist {
+	position: absolute;
+	bottom: 47px;
+	left: 30px;
+}
+
+.lot__watchlist a {
+	display: inline-block;
+	padding: 10px;
+	padding-left: 42px;
+	border: 1px solid #000;
+	border-radius: 5px;
+	color: #000;
+	font-size: 12px;
+	background: url(../images/watchstar.svg) no-repeat 9px 3px;
+	line-height: 12px;
+}
+
+.lot__watchlist a.active {
+	background: url(../images/watchstar_active.svg) no-repeat 9px 3px;
+}
+
+.lot__watchlist a:hover {
+	background-color: #f1f1f1;
+}
+
+.lot__aware {
+	position: absolute;
+	bottom: 20%;
+	right: 0;
+	text-align: right;
+	width: 300%;
+}
+
+.lot__click {
+	position: absolute;
+	bottom: 0;
+	color: #FF0909;
+}
+
+.lot__id, .lot__category, .lot__location, .lot__price, .lot__start, .lot__end {
+
+	margin-top: calc(50% - 35px);
+}
+
+.lot-buttons .btn {
+	max-width: 131px;
+	height: 27px;
+	margin-bottom: 10px;
+}
+
+.lot-buttons {
+	margin: auto;
+	bottom: 20%;
+}
+
+.outlined_right {
+	word-wrap: normal;
+	right: 0;
+	left: auto;
+	text-align: right;
+}
+
+.outlined p {
+	font-size: 12px;
+	line-height: 12px;
+}
+
+.red_a {
+	margin-top: 20px;
+	color: #FF0909;
+}
+
+.time-left {
+	display: flex;
+	justify-content: center;
+	max-width: 40%;
+	margin: auto;
+	margin-bottom: 20%;
+	margin-top: 0;
+}
+
+.time-left > div {
+	position: relative;
+	background-color: #000;
+	color: #fff;
+	font-size: 11px;
+	padding: 7px;
+	margin-right: 7px;
+}
+
+.left_hours::after {
+	position: absolute;
+	bottom: -12px;
+	left: 0;
+	font-size: 8px;
+	content: "Hours";
+	color: #000;
+	background-color: transparent;
+}
+
+.left_days::after {
+	position: absolute;
+	bottom: -12px;
+	left: 0;
+	font-size: 8px;
+	content: "Days";
+	color: #000;
+	background-color: transparent;
+}
+
+.left_minutes::after {
+	position: absolute;
+	bottom: -12px;
+	left: 0;
+	font-size: 8px;
+	content: "Minutes";
+	color: #000;
+	background-color: transparent;
+}
+
+.left_seconds::after {
+	position: absolute;
+	bottom: -12px;
+	left: 0;
+	font-size: 8px;
+	content: "Seconds";
+	color: #000;
+	background-color: transparent;
+}
+
+.notinmin {
+	display: auto;
+	visibility: visible;
+}
+
+@media screen and (max-width: 992px) {
+	p {
+		font-size: 15px;
+		line-height: 18px;
+	}
+
+	aside {
+		position: absolute !important;
+		display: none;
+		z-index: 100000;
+	}
+
+	.aside__row {
+		display: flex;
+	}
+
+	.aside__container {
+		padding: 0;
+	}
+
+	.tenders__input {
+		flex-direction: column !important;
+	}
+
+	.tenders__input .btn {
+		font-size: 18px;
+		line-height: 21px;
+		padding: 21px 39px;
+	}
+
+	.aside__button {
+		display: block;
+		visibility: visible;
+	}
+
+	.notinmin {
+		display: none;
+		visibility: hidden;
+	}
+
+	.lot-grid {
+		grid-template-columns: auto;
+		grid-template-rows: 1fr 1fr;
+		width: 100%;
+	}
+
+	.lot-grid__head {
+		display: grid;
+	}
+
+	.lot__entity {
+		max-height: 100px;
+		padding: 20px 0;
+	}
+
+	.lot__entity::before {
+		display: block;
+	}
+
+	.entity_location, .entity_price, .entity_start, .entity_end {
+		grid-row: 2;
+		margin-top: 50px;
+	}
+
+	.lot__id, .lot__category, .lot__location, .lot__price, .lot__start {
+		margin-top: 10%;
+	}
+
+	.lot__end {
+		margin-top: 0;
+	}
+
+	.aside__row {
+		display: flex;
+	}
+
+	.lot-buttons {
+		bottom: auto;
+	}
+}
+
+@media screen and (max-width: 700px) {
+	h2 {
+		font-size: 30px;
+		font-weight: bold;
+	}
+
+	.lot__watchlist {
+		bottom: 0;
+	}
+
+	.lot__aware {
+		bottom: 8%;
+	}
+
+	.lot__click {
+		bottom: -8px;
+	}
+}

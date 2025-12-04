@@ -1,0 +1,8 @@
+.button_next{
+    position: relative;
+}
+.button_next::after{
+    position: absolute;
+    content: url("../images/next (1) 4.svg");
+    right: 15px;
+}

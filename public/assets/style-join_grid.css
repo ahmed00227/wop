@@ -1,0 +1,485 @@
+.jobline .container{
+    max-width: 1500px !important;
+    font-family: "Roboto-Regular", sans-serif !important;
+    margin-top: -20px;
+}
+aside{
+    margin: 0;
+    visibility: visible;
+    box-shadow: 10px 0 20px rgba(0,0,0, .2);
+    background-color: #fff;
+}
+.aside__row{
+    display: none;
+}
+h2{
+    font-weight: bold;
+    font-size: 60px;
+    text-align: center;
+    color: #0C5E8D;
+    font-size: 70px;
+    line-height: 82px;
+}
+p{
+    font-family: "Roboto-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 23px;
+}
+.row{
+    margin-top: 20px !important;
+}
+main{
+    padding: 34px 70px 50px 70px;
+    text-align: justify;
+    font-family: "Roboto-Regular", sans-serif;
+}
+.input {
+    display: block;
+    border: 1px solid #0C5E8D;
+    box-sizing: border-box;
+    border-radius: 200px;
+    padding: 10px 32px 8px;
+    margin-right: 24px;
+    max-width: 205px;
+    height: 35px;
+    background-color: #fff !important;
+    color: #0C5E8D !important;
+}
+.input:hover{
+    background-color: #fff;
+}
+.dropdown .show{
+    background-color: #fff;
+}
+.input::placeholder{
+    color: #548EB4;
+    font-size: 20px;
+}
+.btn{
+    border-radius: 200px;
+    width: 100%;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-weight: normal;
+}
+.btn-primary{
+    background-color: #013655;
+    font-size: 11px;
+    line-height: 15px;
+    padding: 2px 0;
+    max-height: 22px;
+    max-width: 131px;
+    
+}
+.btn-danger{
+    background-color: #DD4A4A;
+    font-size: 11px;
+    line-height: 15px;
+    padding: 2px 0;
+    max-height: 22px;
+    max-width: 131px;
+    margin-bottom: 5px;
+}
+.trend__nav{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+.trend__link{
+    color: #000;
+    font-size: 20px;
+    line-height: 27px;
+}
+.trend__link_active{
+    font-weight: bold;
+}
+.input-group-prepend .btn{
+    border-radius: 0;
+    border: 1px solid #0C5E8D44;
+    color: #0C5E8D;
+}
+.input-group-prepend{
+    width: 100% !important;
+    flex-direction: row-reverse;
+}
+.table{
+    padding: 28px 35px;
+    border: 1px solid #0C5E8D44;
+    border-radius: 5px;
+}
+.table__row{
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    border-bottom: 1px solid #0C5E8D44;
+    padding: 14px 0;
+}
+.table__row_last{
+    border: none;
+    flex-direction: row-reverse;
+}
+.row__type{
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 23px;
+}
+.row__value{
+    width: 50%;
+    font-size: 15px;
+    line-height: 18px;
+}
+.table__row .btn{
+    border: none;
+    border-radius: 200px !important;
+    max-width: 150px;
+}
+.table__row .btn-danger{
+    color: #fff;
+    font-size: 15px;
+    line-height: 20px;
+}
+.paginator{
+    display: flex;
+    justify-content: center;
+}
+.paginator__entry{
+    color: #0C5E8D;
+    font-size: 13px;
+    line-height: 18px; 
+    text-align: center;
+    padding: 7px 12px;
+    border: 1px solid #0C5E8D;
+    border-radius: 100%;
+    margin-left: 20px;
+}
+.paginator__entry_dots{
+    font-weight: bold;
+    font-size: 30px;
+    border: none;
+}
+.aside__container{
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    padding-top: 260px;
+    padding-bottom: 560px;
+    height: 100%;
+}
+.filter-full{
+    width: 100%;
+}
+.filer form{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.filter__label{
+    margin-left: 20px;
+    color: #0C5E8D;
+    margin-top: 10px;
+}
+.trend__nav, .nav__button{
+    margin-top: 30px;
+}
+
+.aside__button{
+    max-width: 55px;
+    max-height: 22px;
+    border-radius: 5px;
+    border-color: #0C5E8D;
+    color: #0C5E8D;
+    width: 100%;
+    font-size: 10px;
+    line-height: 10px;
+    display: none;
+}
+.tenders__input{
+    display: flex;
+    justify-content: space-between;
+}
+.tenders__input div{
+    flex-grow: 1;
+    text-align: left;
+}
+.tenders__input div .btn{
+    border-radius: 0;
+    color: #0C5E8D;
+    border-color: #0C5E8D;
+    width: 100%;
+}
+.tenders__input div .dropdown-menu {
+    position: absolute;
+    left: 0;
+    flex-shrink: 10;
+}
+.btn-form{
+    max-width: 75px;
+    background: #548EB4;
+    font-size: 11px;
+    margin-top: 20px;
+    padding: 3px 20px;
+    align-self: left;
+}
+.view-as{
+    font-size: 18px;
+    color: #013655;
+}
+.showing{
+    font-size: 18px;
+    color: #013655;
+}
+.post-showing{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3%;
+    color: #013655;
+}
+
+.lot-grid{
+    font-size: 13px;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 170px repeat(7, minmax(10px, 1fr));
+    margin: 30px 5px 2px 5px;
+    padding-bottom: 20px;
+    border: 1px solid rgba(84, 142, 180, 0.5);
+}
+.lot-grid__head{
+    margin-bottom: 0;
+}
+.lot-grid__head{
+    display: none;
+}
+.lot-grid__head_first{
+    display: grid;
+}
+.lot-grid__head .lot__entity{
+    border: none;
+    padding: 5px;
+}
+.lot__entity{
+    position: relative;
+    border: none;
+    padding: 40px 0;
+    text-align: center;
+}
+.lot__entity::before{
+    position: absolute;
+    top: -25px;
+    left: 38%;
+}
+.entity_id::before{
+    content: '#Lot';
+    display: none;
+}
+.entity_category::before{
+    content: 'Category';
+    display: none;
+}
+.entity_location::before{
+    content: 'Location';
+    display: none;
+}
+.entity_price::before{
+    content: 'Price';
+    display:none;
+}
+.entity_start::before{
+    content: 'Start time';
+    display: none;
+}
+.entity_end::before{
+    content: 'End time';
+    display: none;
+}
+.entity_buttons{
+    grid-row: 2;
+    grid-column: 1/10;
+    border: none;
+}
+
+.lot__watchlist{
+    position: absolute;
+    bottom: 0;
+}.lot__watchlist a {
+     display: inline-block;
+     padding: 10px;
+     padding-left: 42px;
+     border: 1px solid #000;
+     border-radius: 5px;
+     color: #000;
+     font-size: 12px;
+     background: url(../images/watchstar.svg) no-repeat 9px 3px;
+     line-height: 12px;
+ }
+
+.lot__watchlist a.active {
+    background: url(../images/watchstar_active.svg) no-repeat 9px 3px;
+}
+
+.lot__watchlist a:hover {
+    background-color: #f1f1f1;
+}
+.lot__aware{
+    position: absolute;
+    bottom: 20%;
+    right: 0;
+    text-align: right;
+    width: 300%;
+    display: none;
+}
+.lot__click{
+    position: absolute;
+    bottom: 0;
+    display: none;
+    color: #FF0909;
+}
+.lot__id, .lot__category, .lot__location, .lot__price, .lot__start, .lot__end{
+    margin-top: 50%;
+    display: none;
+}
+
+.lot-buttons{
+    margin: auto;
+}
+.outlined_right{
+    word-wrap: normal;
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+.outlined p{
+    font-size: 12px;
+    line-height: 12px;
+}
+.red_a{
+    margin-top: 20px;
+    color: #FF0909;
+}
+.time-left{
+    display: flex;
+    justify-content: center;
+    max-width: 40%;
+    margin: auto;
+    margin-bottom: 20%;
+    margin-top: 0;
+}
+.time-left div{
+    position: relative;
+    background-color: #000;
+    color: #fff;
+    font-size: 11px;
+    padding-left: 2px;
+    margin-right: 7px;
+}
+.left_hours::after{
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    font-size: 7px;
+    content: "Hours";
+    color: #000;
+    background-color: transparent;
+}
+.left_days::after{
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    font-size: 7px;
+    content: "Days";
+    color: #000;
+    background-color: transparent;
+}
+.left_minutes::after{
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    font-size: 7px;
+    content: "Minutes";
+    color: #000;
+    background-color: transparent;
+}
+.left_seconds::after{
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    font-size: 7px;
+    content: "Seconds";
+    color: #000;
+    background-color: transparent;
+}
+.notinmin{
+    display: auto;
+    visibility: visible;
+}
+
+.lot-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+@media screen and (max-width: 992px){
+    p{
+        font-size: 15px;
+        line-height: 18px;
+    }
+    aside{
+        position: absolute !important;
+        display: none;
+        z-index: 100000;
+    }
+    .aside__row{
+        display: flex;
+    }
+    .aside__container{
+        padding: 0;
+    }
+    .tenders__input{
+        flex-direction: column !important;
+    }
+    .tenders__input .btn{
+        font-size: 18px;
+        line-height: 21px;
+        padding: 21px 39px;
+    }
+    .aside__button{
+        display: block;
+        visibility: visible;
+    }
+    .notinmin{
+        display: none;
+        visibility: hidden;
+    }
+    .lot-grid{
+        grid-template-columns: auto;
+        grid-template-rows: 1fr 1fr;
+        width: 100%;
+    }
+    .lot-grid__head{
+        display: grid;
+    }
+    .btn-danger{
+        margin: auto;
+    }
+    .lot__entity{
+        max-height: 100px;
+        padding: 50px 0;
+    }
+    .entity_location, .entity_price, .entity_start, .entity_end{
+        grid-row: 2;
+        margin-top: 50px;
+    }
+    .lot__id, .lot__category, .lot__location, .lot__price, .lot__start{
+        margin-top: 10%;
+    }
+    .lot__end{
+        margin-top: 0;
+    }
+}
+
+@media screen and (max-width: 700px){
+    h2{
+        font-size: 30px;
+        font-weight: bold;
+    }
+}

@@ -1,0 +1,114 @@
+.partnershipbox .container{
+    max-width: 1600px !important;
+}
+.partnershipbox{
+    font-family: "Roboto", sans-serif;
+}
+.partnershipbox hr{
+    font-family: "Roboto";
+    color: #0C5E8D;
+}
+.partnershipbox h2{
+    font-family: "Roboto";
+    color: #0C5E8D;
+    font-weight: bold;
+    font-size: 70px;
+    line-height: 82px;
+    text-align: center;
+}
+.partner__container{
+    margin-bottom: 90px;
+}
+.partner__section{
+    display: grid;
+    grid-gap: 23px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-top: 90px;
+}
+.partmer__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.partner__title{
+    color: #0C5E8D;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: 59px;
+    margin-bottom: 57px;
+}
+.partner__title::after{
+    display: block;
+    content: "";
+    width: 200px;
+    border: 2px solid #0C5E8D;
+    margin-top: 10px;
+}
+.partner__title_right-align{
+    text-align: right;
+}
+.partner__title_right-align::after{
+    margin-right: 0;
+    margin-left: auto;
+}
+.partner__title_condensed{
+    letter-spacing: -3px;
+    font-size: 40px;
+}
+.partner__body{
+    color: #000;
+    opacity: 0.6;
+    font-weight: normal;
+    font-size: 20px;
+    line-height: 23px;
+}
+.partner__img{
+    box-shadow: 5px 0px 15px rgba(0, 0, 0, 0.35), 24px 25px 0px #EE3F3F;
+    margin-right: 0;
+    margin-left: auto;
+}
+.partner__img_left-shadow{
+    box-shadow: 5px 0px 15px rgba(0, 0, 0, 0.35), -24px 25px 0px #EE3F3F;
+}
+.partner__more{
+    display: block;
+    position: relative;
+    text-align: right;
+    color: #EE3F3F;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 18px;
+}
+.partner__more:hover{
+    color: #EE3F3F;
+}
+.partner__more::after{
+    content: url(../images/right-red.svg);
+    margin-left: 5px;
+}
+
+@media screen and (max-width: 1000px){
+    .partnershipbox h2{
+        font-size: 30px;
+    }
+    .partner__title{
+        font-size: 25px;
+    }
+    .partner__title_condensed{
+        letter-spacing: 0;
+    }
+    .partner__body{
+        font-size: 15px;
+    }
+    .partner__text_top{
+        grid-row: 1;
+    }
+    .partner__section{
+        grid-template-columns: 1fr;
+    }
+    .partner__img{
+        margin: auto;
+        max-width: 100%;
+    }
+}

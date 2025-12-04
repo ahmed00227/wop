@@ -1,0 +1,240 @@
+
+.main {
+  background: #fff;
+  padding-top: 41px;
+  padding-bottom: 67px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.main-text__title {
+  font-weight: bold;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: -1.5px;
+  color: #0C5E8D;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+}
+
+.main__wrapper {
+  width: 823px;
+}
+
+.form {
+  width: 100%;
+  margin-top: 74px;
+}
+
+.form__item {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.form__item--checkbox {
+  display: flex;
+}
+
+.select {
+  width: 100%;
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+  border: 1px solid #0C5E8D;
+  box-sizing: border-box;
+  border-radius: 200px;
+  outline: none;
+  padding: 10px 34px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  background: url('../images/icons/arrow-select.png') no-repeat right 22px center;
+}
+
+.select option {
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+  outline: none;
+}
+
+.form__input {
+  width: 100%;
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+  border: 1px solid #0C5E8D;
+  box-sizing: border-box;
+  border-radius: 200px;
+  outline: none;
+  padding: 10px 34px;
+}
+
+.form__input::placeholder {
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-right: 44px;
+}
+
+.checkbox:last-child {
+  margin-right: 0;
+}
+
+.checkbox p {
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+}
+
+.google-maps {
+  width: 100%;
+  height: 485px;
+  background: #C4C4C4;
+  border-radius: 15px;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+
+.info {
+  display: flex;
+  margin-top: 39px;
+}
+
+.info__danger {
+  margin-right: 16px;
+  height: 80px
+}
+
+.info__desc {
+  font-size: 20px;
+  line-height: 27px;
+  display: flex;
+  align-items: flex-end;
+  color: #0C5E8D;
+}
+
+.form--border {
+  border: 1px solid #0C5E8D;
+  box-sizing: border-box;
+  border-radius: 15px;
+  padding: 31px 53px 37px 35px;
+}
+
+.form__title {
+  font-size: 50px;
+  line-height: 68px;
+  color: #0C5E8D;
+  text-align: center;
+}
+
+.form__wrapper {
+  margin-top: 24px;
+}
+
+.form--border .form__item--checkbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.form__item textarea {
+  width: 100%;
+  height: 219px;
+  border: 1px solid #0C5E8D;
+  box-sizing: border-box;
+  border-radius: 15px;
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+  padding: 17px 30px;
+  outline: none;
+}
+
+.form__item textarea::placeholder {
+  font-size: 25px;
+  line-height: 34px;
+  color: #0C5E8D;
+}
+.form__item--mobile-select .select, .form__item--mobile-input .form__input {
+  display: none;
+}
+
+@media (max-width: 540px) {
+  .google-maps {
+    font-size: 25px;
+  }
+  .main__wrapper {
+    width: 98%;
+  }
+  .form__item--checkbox {
+    justify-content: space-between;
+  }
+  .form__item--checkbox .checkbox {
+    margin-right: 5px;
+  }
+  .form__item--checkbox .checkbox:last-child {
+    margin-right: 0;
+  }
+  .main-text__title {
+    font-size: 30px;
+    letter-spacing: inherit;
+  }
+  .main {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .header {
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .select, .form__input, .form__input::placeholder, .form__title {
+    font-size: 20px;
+  }
+  .form__title {
+    line-height: inherit;
+  }
+  .select {
+    background-position: right 15px center;
+  }
+}
+@media (max-width: 375px) {
+  .form__item--checkbox {
+    /* flex-direction: column; */
+    align-items: center;
+  }
+  .form__item--checkbox .checkbox {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+  .form__item--checkbox p {
+    font-size: 20px;
+  }
+  .form--border {
+    padding: 31px 35px;
+  }
+  .form--border .form__item:nth-child(2), .form--border .form__item--checkbox, .form__item--mobile-select .form__input, .form__item--mobile-input .select {
+    display: none;
+  }
+  .form__item--mobile-select .select, .form__item--mobile-input .form__input {
+    display: block;
+  }
+  .info__danger {
+    margin-top: 22px;
+  }
+  .footer {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

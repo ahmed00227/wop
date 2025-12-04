@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,100&family=Open+Sans:wght@400;600;700&family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/index.css">
+    <link rel="stylesheet" href="assets/flags.css">
+    <link rel="stylesheet" href="plugins/boostrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/slick-master/slick.css">
+    <!-- header/footer -->
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="assets/header.css">
+    <!-- header/footer -->
+    <!--link rel="stylesheet" href="plugins/slick-master/slick-theme.css"-->
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header__wrapper _wrapper">
+    <div class="header__content">
+      <div class="header__container">
+      <picture><img src="images/logo.png" class="header__logo"></picture>
+      <div class="header__main">
+      <div class="header__title">
+        WORLDWIDE OIL PORTAL
+      </div>
+      <form action="" method="get" class="header__search-forms">
+        <input type="search" name="search" placeholder="Search">
+      </form>
+      <nav class="header__menu">
+        <ul class="header__list">
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Home</a></li>
+          <div class="hiddenMenu hiddenMenu_1">
+            <li class="header__item hide"><a href="#" class="header__link">About us</a></li>
+          </div>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Sale</a></li>
+          <div class="hiddenMenu hiddenMenu_2">
+            <li class="header__item hide"><a href="#" class="header__link">Equipment for Sale</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Business for Sale</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Rent</a></li>
+          <li class="header__item"><a href="#" class="header__link">Service</a></li>
+          <li class="header__item"><a href="#" class="header__link">Tender</a></li>
+          <li class="header__item"><a href="#" class="header__link">Auction</a></li>
+          <li class="header__item"><a href="#" class="header__link">Stocks</a></li>
+          <li class="header__item"><a href="#" class="header__link">Investments</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Job portal</a></li>
+          <div class="hiddenMenu hiddenMenu_3">
+            <li class="header__item hide"><a href="#" class="header__link">Job</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Freelance</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">News</a></li>
+          <li class="header__item"><a href="#" class="header__link">Branches</a></li>
+          <li class="header__item miniSel"><a href="#" class="header__link selector">Partnership</a></li>
+          <div class="hiddenMenu hiddenMenu_4">
+            <li class="header__item hide"><a href="#" class="header__link">My links</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">Results</a></li>
+            <li class="header__item hide"><a href="#" class="header__link">About the program</a></li>
+          </div>
+          <li class="header__item"><a href="#" class="header__link">Contacts</a></li>
+          <li class="header__item"><a href="#" class="header__link">Forum</a></li>
+        </ul>
+      </nav>
+      </div>
+      </div>
+      <div class="header__user user">
+        <a href="#" class="user__button">
+          <picture><source srcset="images/icons/icons.svg#user" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </a>
+      </div>
+      <div class="header__burger burger">
+       <div class="burger__button">
+         <picture><source srcset="images/icons/icons.svg#burger" type="image/webp"><img src="images/icons/icons.svg"></picture>
+        </div>
+        <ul class="burger__list">
+          <li class="burger__item"><a href="#" class="burger__link">Home</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">About us</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Equipment for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Business for sale</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Rent</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Service</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Tender</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Auction</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Stocks</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Investments</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Job</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Freelance</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">News</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Branches</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Contacts</a></li>
+          <li class="burger__item"><a href="#" class="burger__link">Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="header__info">
+      <div class="header__toggle-buttons">
+        <div class="header__language-picker">
+          <div class="header__current-language selector">
+              <i class="flag-GB"></i> EN
+          </div>
+          <div class="header__language-list">
+            <a href="#" class="lang"><i class="flag-GB"></i> EN</a>
+            <a href="#" class="lang"><i class="flag-AE"></i> AR</a>
+            <a href="#" class="lang"><i class="flag-FR"></i> FR</a>
+            <a href="#" class="lang"><i class="flag-RU"></i> RU</a>
+          </div>
+        </div>
+        <div class="header__account-buttons">
+          <a href="#" class="header__acount-link">Login</a>
+          <span class="header__line">|</span>
+          <div class="header__acount-link selector">Register</div>
+          <div class="header__account-content">
+            <a href="#" class="aact User">User</a>
+            <a href="#" class="aact Comapny">Company</a>
+          </div>
+        </div>
+      </div>
+      <div class="header__text">
+        <div class="header__info-word">
+          REGISTERED
+        </div>
+        <div class="header__statistics">
+          Companies: 20 from 9 countries<br>Users: 48 from 13 countries<br>Online: 1
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- REDAEH -->
+<div class="freelance">
+<h1>Worldwide freelance</h1>
+
+<section class="freelance_banner">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6">
+        <h2>Start working at home</h2>
+        <p>It is a professional resource designed to search for work or freelancer for remote work</p>
+        <a href="#"><button class="customer">I am a customer</button></a>
+        <a href="#"><button class="freelancer">I am a freelancer</button></a>
+      </div>
+      <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 freelance_banner_img">
+        <img src="images/1_fxD8_ysjlLCPEbsFDcxd-Q (1) 1.svg" alt="">
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas_of_work">
+  <div class="container">
+    <h2><span>Areas</span> of work</h2>
+    <div class="areas_container">
+      <div class="item">
+        <a href="#">
+          <img src="images/https___cdn.cnn 1.jpg" alt="">
+          <div class="hover">
+            <p>Writing</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="item">
+        <a href="#">
+          <img src="images/IMG_4022-copy 1.jpg" alt="">
+          <div class="hover">
+            <p>Design</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="item">
+        <a href="#">
+          <img src="images/top-web-development-tools-every-developer-should-use 1.jpg" alt="">
+          <div class="hover">
+            <p>Web-Development</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="item">
+        <a href="#">
+          <img src="images/zptpm1f69p3qhrck237r 1.jpg" alt="">
+          <div class="hover">
+            <p>Programming</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="item">
+        <a href="#">
+          <img src="images/fce5a9edf52c7d834ff919d01b26fd456fc2c64a 1.jpg" alt="">
+          <div class="hover">
+            <p>Tutorship</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="item">
+        <a href="#">
+          <img src="images/1_WBU7OkE6FduRVfO1gyEF-g 1 (1).jpg" alt="">
+          <div class="hover">
+            <p>Videomaking</p>
+          </div>
+        </a>
+      </div>
+    </div>
+    <a href="#" class="more">More areas <img src="images/next (1) 4.png" alt=""></a>
+  </div>
+</section>
+
+<section class="how_it_works">
+  <div class="container">
+    <h2>How it works?</h2>
+    <div class="steps row">
+      <div class="step col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+        <div class="circle">
+          <span>1</span>
+        </div>
+        <h3>Post a job</h3>
+        <p>Tell us about your project. Upwork connects you with top talent around the world, or near you.</p>
+      </div>
+
+      <div class="step col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+        <div class="circle">
+          <span>2</span>
+        </div>
+        <h3>Freelancers come to you</h3>
+        <p>Get qualified proposals within 24 hours. Compare bids, reviews, and prior work. Interview favorites and hire the best fit.</p>
+      </div>
+
+      <div class="step col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+        <div class="circle">
+          <span>3</span>
+        </div>
+        <h3>Collaborate easily</h3>
+        <p>Use Upwork to chat or video call, share files, and track project milestones from your desktop or mobile.</p>
+      </div>
+
+      <div class="step col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+        <div class="circle">
+          <span>4</span>
+        </div>
+        <h3>Payment simplified</h3>
+        <p>Pay hourly or fixed-price and receive invoices through Upwork. Pay for work you authorize.</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+</div>
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="footer_main">
+        <div>
+            <div>
+                <p class="footer_title">Information</p><br>
+                <p><a href="#">Home</a></p>
+                <p><a href="#">Equipment for sale</a></p>
+                <p><a href="#">Equipment for rent</a></p>
+                <p><a href="#">Business for sale</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p><a href="#">Join Auction</a></p>
+                <p><a href="#">Auctions Calendar</a></p>
+                <p><a href="#">Watch list</a></p>
+                <p><br><a href="#">Oli well Drilling services</a></p>
+                <p><a href="#">Equipment repair services</a></p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <p class="footer_title">Contacts</p>
+                <p><a href="#">2323, Dubai, Jebel Ali</a><br><a href="#">+971506952288</a><br><a href="#">info@aligmail.com</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+</footer>
+<div class="footer__line">WORLDWIDE OIL PORTAL  2020</div>
+<!-- RETOOF -->
+<!-- Header Burger Script -->
+<script src="assets/script.min.js"></script>
+<!---->
+
+<script src="plugins/jquery/jquery-3.5.1.slim.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.min.js"></script>
+<script src="plugins/boostrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/boostrap/js/popper.min.js"></script>
+<script src="plugins/slick-master/slick.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+
+</body>
+</html>

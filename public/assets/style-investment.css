@@ -1,0 +1,177 @@
+.container{
+    max-width: 1600px !important;
+}
+.investment{
+    font-family: "Roboto-Regular", sans-serif;
+}
+.investment h2{
+    color: #0C5E8D;
+    font-weight: bold;
+    font-size: 70px;
+    line-height: 82px;
+    text-align: center;
+    margin: 25px;
+}
+.invest__button{
+    min-width: 180px;
+    height: 50px !important;
+    border-radius: 100px !important;
+    font-size: 20px !important;
+    margin: 0 16px;
+    border: none !important;
+}
+.invest__button_primary{
+    background-color: #0C5E8D !important;
+    box-shadow: 0px 5px 20px rgba(12, 94, 141, 0.45);
+    border-radius: 100px;
+}
+.invest__button_light{
+    background-color: transparent !important;
+    color: #fff !important;
+}
+.invest__section{
+    background-image: url(../images/invest/background0.svg), linear-gradient(111.97deg, #548EB4 0%, #FF7575 84.06%);
+    background-repeat: no-repeat, no-repeat;
+    background-position: 80% 100%;
+    padding: 60px;
+}
+.invest__become{
+    color: #fff;
+}
+.become__title{
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: normal;
+    font-size: 60px;
+    line-height: 73px;
+}
+.become__give{
+    font-size: 30px;
+    line-height: 35px;
+}
+.become__options{
+    opacity: 0.7;
+    font-size: 20px;
+    line-height: 23px;
+}
+.become__options li{
+    margin-top: 15px;
+}
+.become__options li::before{
+    content: url(../images/invest/marker.svg);
+    margin-right: 12px;
+}
+.become__buttons{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    margin-right: 10%;
+}
+.buy__section h3{
+    color: #0C5E8D;
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 47px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 120px;
+}
+.buy__section h3::after{
+    display: block;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+    content: "";
+    width: 170px;
+    border: 2px solid #0C5E8D;
+}
+.buy__payment{
+    display: flex;
+    justify-content: space-around;
+}
+.element__head{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 30%;
+}
+.element__title{
+    color: #548EB4;
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 47px;
+    margin-bottom: 15px;
+}
+.element__prev, .element__next{
+    cursor: pointer;
+    margin-left: 15px;
+}
+.element_inactive{
+    opacity: .5;
+    cursor: default;
+}
+.element__button{
+    background-color: #DDD !important;
+    border: none !important;
+    height: 115px;
+    width: 160px;
+    font-weight: bold !important;
+    font-size: 40px !important;
+    color: #363636 !important;
+}
+.element__buttons{
+    padding: 10px;
+    background-color: #DDD;
+    max-width: 500px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.element__button:not(:last-child){
+    border-right: 2px solid #00000044 !important;
+}
+.buy__confirmation{
+    text-align: center;
+    margin-bottom: 52px;
+}
+.confirmation__title{
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 47px;
+    color: #548EB4;
+}
+.confirm__input{
+    padding: 5px;
+    opacity: 0.3;
+    color: #000;
+    font-size: 20px;
+    line-height: 23px;
+    border-bottom: 1px solid #000;
+    margin-bottom: 20px;
+}
+
+@media screen and (max-width: 500px){
+    
+    .investment h2{
+        font-size: 45px;
+        margin: 12px;
+    }
+    .investment h3{
+        font-size: 23px;
+    }
+    .become__title{
+        font-size: 23px;
+    }
+    .become__give{
+        font-size: 15px;
+    }
+    .become__options{
+        font-size: 13px;
+    }
+    .buy__payment{
+        flex-direction: column;
+    }
+    .invest__section{
+        padding-bottom: 520px;
+    }
+}
